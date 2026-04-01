@@ -1,0 +1,9 @@
+:root {
+  --main-bg-color: #253334;
+  --secondary-bg-color: #F7F3F0;
+  --main-text-color: #FFFFFF;
+  --secondary-bg-color: #000000;
+  --alegreya: "Alegreya", serif, sans-serif;
+}
+
+* {box-sizing: border-box;}
